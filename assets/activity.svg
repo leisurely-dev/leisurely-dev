@@ -8,16 +8,16 @@
   <rect x="0.5" y="0.5" width="879" height="151" rx="10" fill="#0d1117" stroke="#1f3547"/>
   <rect x="0.5" y="0.5" width="879" height="1.5" rx="1" fill="url(#edge)"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="852" y="40" font-size="11" fill="#5b7183" text-anchor="end">updated 2026-12-05</text>
+    <text x="852" y="40" font-size="11" fill="#5b7183" text-anchor="end">updated 2026-12-06</text>
     <text x="28" y="40" font-size="11" letter-spacing="2.2" fill="#5b7183">PUBLIC REPOS</text>
     <circle cx="32" cy="70" r="2.5" fill="#2f6b8a"/>
     <text x="50" y="74" font-size="14" fill="#c9d1d9">cleanyourtv-tvos-skin</text>
-    <text x="852" y="74" font-size="11" fill="#5b7183" text-anchor="end">Python · 29d ago</text>
+    <text x="852" y="74" font-size="11" fill="#5b7183" text-anchor="end">Python · 30d ago</text>
     <circle cx="32" cy="96" r="2.5" fill="#2f6b8a"/>
     <text x="50" y="100" font-size="14" fill="#c9d1d9">leisurely-dev.github.io</text>
-    <text x="852" y="100" font-size="11" fill="#5b7183" text-anchor="end">HTML · 36d ago</text>
+    <text x="852" y="100" font-size="11" fill="#5b7183" text-anchor="end">HTML · 37d ago</text>
     <circle cx="32" cy="122" r="2.5" fill="#2f6b8a"/>
     <text x="50" y="126" font-size="14" fill="#c9d1d9">forensics-notes</text>
-    <text x="852" y="126" font-size="11" fill="#5b7183" text-anchor="end">Shell · 36d ago</text>
+    <text x="852" y="126" font-size="11" fill="#5b7183" text-anchor="end">Shell · 37d ago</text>
   </g>
 </svg>
